@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HR Dashboard | Employee Management</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <div class="logo-icon">HR</div>
+            <h2>NexusHR</h2>
+        </div>
+        <nav class="sidebar-nav" id="sidebarNav">
+            <a href="#" class="nav-item active" data-view="dashboard">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="14" y="14" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect></svg>
+                Dashboard
+            </a>
+            <a href="#" class="nav-item" data-view="employees">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+                Employees
+            </a>
+            <a href="#" class="nav-item" data-view="attendance">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+                Attendance
+            </a>
+            <a href="#" class="nav-item" data-view="payroll">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="1" x2="12" y2="23"></line><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
+                Payroll
+            </a>
+            <a href="#" class="nav-item" data-view="settings">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg>
+                Settings
+            </a>
+        </nav>
+    </aside>
+
+    <main class="main-content">
+        
+        <header class="mobile-header">
+            <div class="logo-icon">HR</div>
+            <h2>NexusHR</h2>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">☰</button>
+        </header>
+
+        <section class="view active" id="view-dashboard">
+            <h1 class="page-title">Dashboard Overview</h1>
+            
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <h3>Total Employees</h3>
+                    <div class="stat-value" id="stat-total">0</div>
+                    <div class="stat-trend positive">↑ 4% from last month</div>
+                </div>
+                <div class="stat-card">
+                    <h3>Departments</h3>
+                    <div class="stat-value">5</div>
+                    <div class="stat-trend neutral">− No change</div>
+                </div>
+                <div class="stat-card">
+                    <h3>Open Positions</h3>
+                    <div class="stat-value">12</div>
+                    <div class="stat-trend positive">↑ 2 new this week</div>
+                </div>
+                <div class="stat-card">
+                    <h3>Monthly Hires</h3>
+                    <div class="stat-value">8</div>
+                    <div class="stat-trend negative">↓ 10% from last month</div>
+                </div>
+            </div>
+
+            <div class="dashboard-grid">
+                <div class="card chart-card">
+                    <h3>Headcount by Department</h3>
+                    <div class="chart-container" id="deptChartContainer">
+                        </div>
+                </div>
+                <div class="card feed-card">
+                    <h3>Recent Activity</h3>
+                    <div class="activity-feed">
+                        <div class="feed-item">
+                            <div class="feed-icon blue"></div>
+                            <div class="feed-text"><strong>Sarah Jenkins</strong> joined Engineering</div>
+                            <div class="feed-time">2 hours ago</div>
+                        </div>
+                        <div class="feed-item">
+                            <div class="feed-icon yellow"></div>
+                            <div class="feed-text"><strong>Michael Chen</strong> requested Annual Leave</div>
+                            <div class="feed-time">5 hours ago</div>
+                        </div>
+                        <div class="feed-item">
+                            <div class="feed-icon green"></div>
+                            <div class="feed-text">Payroll processed for October</div>
+                            <div class="feed-time">1 day ago</div>
+                        </div>
+                        <div class="feed-item">
+                            <div class="feed-icon red"></div>
+                            <div class="feed-text"><strong>David Clark</strong> status changed to Terminated</div>
+                            <div class="feed-time">2 days ago</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="view" id="view-employees">
+            <h1 class="page-title">Employee Directory</h1>
+            
+            <div class="card table-card">
+                <div class="table-controls">
+                    <input type="text" id="empSearch" placeholder="Search by name or role..." class="search-input">
+                    <select id="deptFilter" class="filter-select">
+                        <option value="All">All Departments</option>
+                        <option value="Engineering">Engineering</option>
+                        <option value="Sales">Sales</option>
+                        <option value="Marketing">Marketing</option>
+                        <option value="HR">HR</option>
+                        <option value="Design">Design</option>
+                    </select>
+                    <select id="statusFilter" class="filter-select">
+                        <option value="All">All Statuses</option>
+                        <option value="Active">Active</option>
+                        <option value="On Leave">On Leave</option>
+                        <option value="Terminated">Terminated</option>
+                    </select>
+                </div>
+
+                <div class="table-responsive">
+                    <table class="data-table" id="employeesTable">
+                        <thead>
+                            <tr>
+                                <th data-sort="name">Name <span>↕</span></th>
+                                <th data-sort="dept">Department <span>↕</span></th>
+                                <th data-sort="role">Role <span>↕</span></th>
+                                <th>Status</th>
+                                <th data-sort="joinDate">Join Date <span>↕</span></th>
+                            </tr>
+                        </thead>
+                        <tbody id="empTableBody">
+                            </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <section class="view" id="view-attendance">
+            <h1 class="page-title">Attendance (Current Month)</h1>
+            <div class="card attendance-card">
+                <div class="attendance-legend">
+                    <span class="legend-item"><span class="badge bg-green">P</span> Present</span>
+                    <span class="legend-item"><span class="badge bg-red">A</span> Absent</span>
+                    <span class="legend-item"><span class="badge bg-yellow">L</span> Leave</span>
+                </div>
+                <div class="table-responsive">
+                    <table class="data-table attendance-table">
+                        <thead>
+                            <tr id="attHeaderRow">
+                                <th>Employee</th>
+                                </tr>
+                        </thead>
+                        <tbody id="attTableBody">
+                            </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <section class="view" id="view-payroll">
+            <h1 class="page-title">Payroll Processing</h1>
+            <div class="card table-card">
+                <div class="table-responsive">
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>Employee</th>
+                                <th>Department</th>
+                                <th>Base Salary</th>
+                                <th>Bonuses</th>
+                                <th>Deductions</th>
+                                <th>Net Pay</th>
+                            </tr>
+                        </thead>
+                        <tbody id="payrollTableBody">
+                            </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <section class="view" id="view-settings">
+            <h1 class="page-title">Settings</h1>
+            <div class="card">
+                <p>System configurations and preferences would be located here.</p>
+            </div>
+        </section>
+
+    </main>
+
+    <div class="drawer-overlay" id="drawerOverlay"></div>
+    <div class="drawer" id="empDrawer">
+        <div class="drawer-header">
+            <h2 id="drwName">Employee Name</h2>
+            <button class="close-drawer" id="closeDrawer">×</button>
+        </div>
+        <div class="drawer-body">
+            <div class="drw-profile-header">
+                <div class="drw-avatar" id="drwAvatar">AB</div>
+                <div>
+                    <div class="drw-role" id="drwRole">Role Title</div>
+                    <div class="drw-dept" id="drwDept">Department</div>
+                    <div id="drwStatus" class="badge mt-2">Status</div>
+                </div>
+            </div>
+            
+            <div class="drw-section">
+                <h3>Contact Information</h3>
+                <div class="drw-info-row">
+                    <span class="label">Email:</span>
+                    <span class="value" id="drwEmail">email@example.com</span>
+                </div>
+                <div class="drw-info-row">
+                    <span class="label">Phone:</span>
+                    <span class="value" id="drwPhone">(555) 000-0000</span>
+                </div>
+                <div class="drw-info-row">
+                    <span class="label">Join Date:</span>
+                    <span class="value" id="drwJoin">YYYY-MM-DD</span>
+                </div>
+            </div>
+
+            <div class="drw-section">
+                <h3>Attendance Summary (YTD)</h3>
+                <div class="attendance-stats">
+                    <div class="a-stat">
+                        <div class="a-val text-green" id="drwP">0</div>
+                        <div class="a-label">Present</div>
+                    </div>
+                    <div class="a-stat">
+                        <div class="a-val text-yellow" id="drwL">0</div>
+                        <div class="a-label">Leave</div>
+                    </div>
+                    <div class="a-stat">
+                        <div class="a-val text-red" id="drwA">0</div>
+                        <div class="a-label">Absent</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
